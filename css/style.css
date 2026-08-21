@@ -569,14 +569,6 @@ a:hover {
     box-shadow: var(--shadow-hover);
 }
 
-.pub-item.first-author {
-    border-left: 4px solid var(--primary-color);
-}
-
-.pub-item.featured {
-    background: linear-gradient(135deg, rgba(70, 130, 180, 0.05) 0%, rgba(44, 90, 160, 0.05) 100%);
-}
-
 .pub-marker {
     display: inline-block;
     background: var(--primary-color);
@@ -585,18 +577,6 @@ a:hover {
     border-radius: 4px;
     font-size: 0.75rem;
     font-weight: 600;
-    margin-bottom: 0.75rem;
-}
-
-.featured-badge {
-    display: inline-block;
-    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
-    color: var(--white);
-    padding: 0.25rem 0.75rem;
-    border-radius: 4px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    margin-left: 0.5rem;
     margin-bottom: 0.75rem;
 }
 
@@ -716,6 +696,55 @@ a:hover {
     background: var(--white);
     border-radius: 12px;
     box-shadow: var(--shadow);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.team-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.team-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-4px);
+}
+
+.team-card-image img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: var(--shadow);
+    margin: 0 auto 1.25rem;
+}
+
+.team-card h3 {
+    color: var(--primary-dark);
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.team-card-title {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.75rem;
+}
+
+.team-card-bio {
+    color: var(--text-medium);
+    font-size: 0.95rem;
+    line-height: 1.6;
 }
 
 /* Join Page */
